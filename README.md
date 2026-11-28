@@ -75,7 +75,6 @@ Contributions to this project are welcome! If you have ideas for improvements or
 
 Thank you for exploring our Retail Customer Segmentation project. We hope you find the insights and code valuable for your data-driven marketing initiatives. If you have any questions or feedback, please don't hesitate to reach out!
 
-[![GitHub](https://img.shields.io/badge/GitHub-Connect-blue)](https://github.com/amirmahdi-alavi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/amirmahdi-alavi)
+
 
 Happy analyzing and segmenting! 🛍️📊🎯
